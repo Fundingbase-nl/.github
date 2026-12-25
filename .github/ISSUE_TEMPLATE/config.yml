@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Vraag over een financiering of investering
+    url: https://fundingbase.nl/contact/
+    about: Neem rechtstreeks contact met ons op. Zet geen persoonlijke of financiële gegevens op GitHub.
+  - name: Beveiligingsprobleem melden
+    url: https://github.com/Fundingbase-nl/.github/blob/main/SECURITY.md
+    about: Meld kwetsbaarheden per e-mail, niet in een issue.

@@ -1,0 +1,7 @@
+{
+  "name": "FundingBase: Node.js-tests",
+  "description": "Installeert de pakketten en draait npm test bij elke pull request en push naar de standaardbranch.",
+  "iconName": "octicon checklist",
+  "categories": ["JavaScript"],
+  "filePatterns": ["package.json$"]
+}

@@ -1,0 +1,44 @@
+name: Fout melden
+description: Iets werkt niet zoals het hoort
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Zet geen wachtwoorden, sleutels of klantgegevens in deze melding, ook niet in schermafbeeldingen.
+  - type: textarea
+    id: probleem
+    attributes:
+      label: Wat gaat er mis?
+      description: Beschrijf wat er gebeurt en wat je had verwacht.
+    validations:
+      required: true
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Hoe kunnen we het nadoen?
+      placeholder: |
+        1. Ga naar ...
+        2. Klik op ...
+        3. Je ziet ...
+    validations:
+      required: true
+  - type: dropdown
+    id: gevolg
+    attributes:
+      label: Hoe groot is het gevolg?
+      options:
+        - Niemand kan verder werken
+        - Een belangrijk onderdeel werkt niet
+        - Het is lastig, maar er is een omweg
+        - Het is een kleinigheid
+    validations:
+      required: true
+  - type: input
+    id: omgeving
+    attributes:
+      label: Waar gebeurt het?
+      placeholder: "Bijvoorbeeld: de live versie, Chrome op Windows"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Foutmelding of schermafbeelding
