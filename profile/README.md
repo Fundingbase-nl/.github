@@ -8,14 +8,21 @@ FundingBase regelt bedrijfs- en vastgoedfinancieringen vanaf € 1 miljoen. We z
 
 ## Wat we financieren
 
-| Vastgoed | Bedrijf |
-| --- | --- |
-| **[Verhuurhypotheek](https://fundingbase.nl/vastgoedfinanciering/verhuurhypotheek/)**<br>Verhuurd zakelijk vastgoed kopen of herfinancieren | **[Werkkapitaal](https://fundingbase.nl/bedrijfsfinanciering/werkkapitaal/)**<br>Ruimte voor groei, voorraad en lopende kosten |
-| **[Overbruggingsfinanciering](https://fundingbase.nl/vastgoedfinanciering/overbruggingsfinanciering/)**<br>Tijdelijk, tot de verkoop of definitieve financiering rond is | **[Bedrijfsovername](https://fundingbase.nl/bedrijfsfinanciering/bedrijfsovername/)**<br>Management-buy-out, buy-in of strategische overname |
-| **[Projectontwikkeling](https://fundingbase.nl/vastgoedfinanciering/projectontwikkeling/)**<br>Nieuwbouw, transformatie en herontwikkeling | |
-| **[Bedrijfshypotheek](https://fundingbase.nl/vastgoedfinanciering/bedrijfshypotheek/)**<br>Een eigen bedrijfspand kopen of herfinancieren | |
+### Vastgoed
 
-Daarnaast brengen we [investeerders](https://fundingbase.nl/investeerders/) in contact met ondernemers en vastgoedprojecten.
+- **[Verhuurhypotheek](https://fundingbase.nl/vastgoedfinanciering/verhuurhypotheek/)**: Verhuurd zakelijk vastgoed kopen of herfinancieren
+- **[Overbruggingsfinanciering](https://fundingbase.nl/vastgoedfinanciering/overbruggingsfinanciering/)**: Tijdelijk, tot de verkoop of definitieve financiering rond is
+- **[Projectontwikkeling](https://fundingbase.nl/vastgoedfinanciering/projectontwikkeling/)**: Nieuwbouw, transformatie en herontwikkeling
+- **[Bedrijfshypotheek](https://fundingbase.nl/vastgoedfinanciering/bedrijfshypotheek/)**: Een eigen bedrijfspand kopen of herfinancieren
+
+### Bedrijf
+
+- **[Werkkapitaal](https://fundingbase.nl/bedrijfsfinanciering/werkkapitaal/)**: Ruimte voor groei, voorraad en lopende kosten
+- **[Bedrijfsovername](https://fundingbase.nl/bedrijfsfinanciering/bedrijfsovername/)**: Management-buy-out, buy-in of strategische overname
+
+### Investeren
+
+We brengen [investeerders](https://fundingbase.nl/investeerders/) in contact met ondernemers en vastgoedprojecten.
 
 ## Van kennismaking tot financiering
 
@@ -36,4 +43,4 @@ Hier beheren we de software die we voor ons eigen werk bouwen, zoals automatiser
 ## Contact
 
 FundingBase, Wijnbergseweg 105a, 7007 AA Doetinchem<br>
-[0314-234142](tel:+31314234142) · [info@fundingbase.nl](mailto:info@fundingbase.nl)
+0314-234142 · [info@fundingbase.nl](mailto:info@fundingbase.nl)
